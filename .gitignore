@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+dataset_old/
+dataset/
+penyakit_cabe_2/
+uploads/
+*.keras
+*.h5
